@@ -7,6 +7,13 @@ Perdi o pé esquerdo num acidente de moto em 2018. Hoje viajo o Brasil e o mundo
 - PolliVision — gerador de vídeo com IA
 - IA-Books — gerador de ebooks profissionais
 - ViralFlow — editor automático de vídeo para YouTube
+## 🎥 Ganhar Dinheiro com IA — meu canal novo no YouTube
+Dicas de IA para ganhar dinheiro: aprenda a usar todas as IAs do mercado e a transformar IA em renda — incluindo trabalho humano treinando IA. Um vídeo por dia, sempre mostrando a tela.
+▶️ [youtube.com/@GanharDinheirocomIA-t3n](https://www.youtube.com/@GanharDinheirocomIA-t3n)
+
+### Último vídeo
+_Nenhum vídeo publicado ainda — o primeiro sai em breve._
+
 ## Disponível para freelancer
 Sistemas sob medida, automação com IA e produção de vídeo. Orçamento fechado antes de começar, pagamento só depois de testar e aprovar.
 ## Contato
